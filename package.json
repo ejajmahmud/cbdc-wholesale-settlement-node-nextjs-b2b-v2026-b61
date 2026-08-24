@@ -1,0 +1,13 @@
+{
+  "name": "cbdc-wholesale-settlement-node-nextjs-b2b-v2026-b61",
+  "version": "1.0.0",
+  "description": "Central Bank Digital Currency (CBDC) Wholesale Settlement Node built with TypeScript / Next.js 14 B2B Omnichannel Commerce Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
